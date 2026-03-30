@@ -1,0 +1,276 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Water Strategy — Neuf Méridia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-primary: #3D6B4F;
+            --brand-secondary: #BCA37F;
+            --waste-water: #2E7D9A;
+            --text-main: #2c3e50;
+            --sub-text: #546e7a;
+            --bg-light: #f8f9fa;
+            --white: #ffffff;
+            --shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-main);
+            background: var(--bg-light);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -40px auto 100px;
+            padding: 0 20px;
+        }
+
+        .report-card {
+            background: var(--white);
+            padding: 60px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--brand-primary);
+            display: block;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--waste-water);
+            padding-bottom: 10px;
+            margin-top: 50px;
+            font-size: 24px;
+        }
+
+        h3 {
+            margin-top: 30px;
+            color: var(--brand-primary);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background: #fbfbfb;
+            color: var(--sub-text);
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        .highlight-box {
+            background: rgba(46, 125, 154, 0.05);
+            border-left: 5px solid var(--waste-water);
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .nav-btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: var(--brand-primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 14px;
+            transition: 0.3s;
+            margin-bottom: 40px;
+        }
+
+        .nav-btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        .footer-note {
+            font-size: 12px;
+            color: var(--sub-text);
+            text-align: center;
+            margin-top: 40px;
+        }
+            /* Mobile overrides */
+        @media screen and (max-width: 768px) {
+            body { flex-direction: column; }
+            aside { position: relative; width: 100%; height: auto; padding: 20px; }
+            nav button span, .logo span { display: inline !important; }
+            main { margin-left: 0 !important; width: 100%; padding: 20px 15px !important; }
+            .grid-5 { grid-template-columns: 1fr !important; }
+            header, section { padding: 30px 15px; }
+            .container { padding: 0 10px; margin-top: -30px; }
+            h1 { font-size: 32px !important; line-height: 1.2; word-wrap: break-word; }
+            h2 { font-size: 24px !important; }
+            .report-card, .card { padding: 20px; }
+            .projects-grid, .feature-grid, .timeline-summary, .stat-row, .tag-row, div[style*="grid"] { 
+                grid-template-columns: 1fr !important;
+                display: flex !important;
+                flex-direction: column !important;
+            }
+            .stat-row { flex-direction: row !important; flex-wrap: wrap; }
+            .stat-pill { flex: 1 1 40%; margin-bottom: 10px; }
+            .tabs { display: flex; flex-direction: column; width: 100%; }
+            .tab-btn { margin: 5px 0; width: 100%; text-align: left; }
+            img { max-width: 100% !important; height: auto !important; }
+            .visual-box { padding: 0 !important; margin: 20px 0 !important; }
+            .flow-strip { flex-direction: column; gap: 10px; }
+            table { display: block; overflow-x: auto; white-space: nowrap; }
+            th, td { padding: 10px; font-size: 12px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container" style="margin:0 auto; padding:0;">
+        <span class="subtitle">Nice Écovallée — Plaine du Var</span>
+        <h1>NEUF MÉRIDIA BLUE WATER STRATEGY</h1>
+        <p style="color:var(--sub-text); font-weight:500;">Comprehensive Water Management Research Report | March 2026</p>
+    </div>
+</header>
+
+<div class="container">
+    <a href="index.html#waste" class="nav-btn">← Back to District Overview</a>
+
+    <div class="report-card">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <img src="assets/site/blue_water_strategy_diagram.png" alt="Blue Water Strategy Diagram" 
+                style="width: 70%; border-radius: 12px; box-shadow: var(--shadow);">
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-bottom:40px;">
+            <div>
+                <table>
+                    <tr><th>Metric</th><th>Value</th></tr>
+                    <tr><td>Total Site Area</td><td>64 Hectares</td></tr>
+                    <tr><td>Green Space</td><td>20 Hectares (31.25%)</td></tr>
+                    <tr><td>Residents</td><td>12,000</td></tr>
+                    <tr><td>Daily Visitors</td><td>3,000</td></tr>
+                </table>
+            </div>
+            <div>
+                <table>
+                    <tr><th>Capacity</th><th>Standard</th></tr>
+                    <tr><td>Housing Units</td><td>5,430</td></tr>
+                    <tr><td>Target Jobs</td><td>6,000</td></tr>
+                    <tr><td>Annual Demand</td><td>~1.46 Billion Litres</td></tr>
+                    <tr><td>Potable Target</td><td>35-45% Reduction</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <section>
+            <h2>1. EXECUTIVE SUMMARY</h2>
+            <p>This report provides a comprehensive analysis of the blue water strategy for the Neuf Méridia urban development project — a 64-hectare eco-district anchored within the Nice Écovallée framework. The district is designed to house 12,000 permanent residents, host 6,000 jobs, and preserve 20 hectares of renaturalized green space.</p>
+            <div class="highlight-box">
+                <strong>Key Finding:</strong> Total estimated annual water demand is approximately 1.46 million cubic metres (m³/yr). Full implementation of circular systems — rainwater harvesting, greywater reuse, and REUT from Haliotis 2 — will reduce potable mains consumption by up to 45%.
+            </div>
+        </section>
+
+        <section>
+            <h2>2. DEMOGRAPHIC WATER MODELLING</h2>
+            <p>Weight average domestic consumption is targeted at <strong>130 L/person/day</strong>, significantly lower than the 148 L/p/d French average through efficiency mandates.</p>
+            <table>
+                <tr>
+                    <th>Demographic Group</th>
+                    <th>Share</th>
+                    <th>Daily Use (L)</th>
+                    <th>Note</th>
+                </tr>
+                <tr><td>Students</td><td>15%</td><td>100–120 L</td><td>University campus profile</td></tr>
+                <tr><td>Elderly residents (65+)</td><td>25%</td><td>90–110 L</td><td>Medical overhead included</td></tr>
+                <tr><td>Family households</td><td>45%</td><td>140–160 L</td><td>Primary domestic demand</td></tr>
+                <tr><td>Low-income workers</td><td>10%</td><td>110–130 L</td><td>Standard domestic</td></tr>
+                <tr><td>High-income earners</td><td>5%</td><td>160–220 L</td><td>Private terraces/amenities</td></tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>3. ANNUAL DEMAND BREAKDOWN</h2>
+            <h3>3.1 Domestic Use (571,663 m³/yr)</h3>
+            <p>Includes bathing (346,020 m³), toilet flushing (87,600 m³), cooking (56,940 m³), and laundry (43,873 m³).</p>
+            
+            <h3>3.2 Commercial & Industrial (161,713 m³/yr)</h3>
+            <p>Includes university academic buildings, R&D labs, and HVAC cooling towers.</p>
+
+            <h3>3.3 Green Space & Public Realm (43,860 m³/yr)</h3>
+            <p>Irrigation for the 20-hectare Grand Parc and district-wide street cleaning.</p>
+        </section>
+
+        <section>
+            <h2>4. THE 4-TIER RECYCLING CASCADE</h2>
+            <div class="highlight-box" style="background:rgba(61,107,79,0.05); border-left-color:var(--brand-primary);">
+                <strong>Supply Integration:</strong> The district operates on a hierarchical use cascade where water is used at the highest quality, then captured for lower-grade reuse.
+            </div>
+            <table>
+                <tr>
+                    <th>Source</th>
+                    <th>Annual Yield</th>
+                    <th>Application</th>
+                </tr>
+                <tr><td><strong>Rainwater Harvesting</strong></td><td>144,038 m³</td><td>Toilets, Surface Cleaning</td></tr>
+                <tr><td><strong>Greywater Reuse</strong></td><td>190,000 m³</td><td>Laundry, Sub-surface Irrigation</td></tr>
+                <tr><td><strong>REUT (Haliotis 2)</strong></td><td>67,000 m³</td><td>Park Irrigation, Public Features</td></tr>
+                <tr><td><strong>Condensate Recovery</strong></td><td>6,500 m³</td><td>HVAC & Technical Cleaning</td></tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>5. REGULATORY & STORAGE INFRASTRUCTURE</h2>
+            <p>Compliance with <strong>LEMA 2006</strong> and <strong>EICH 2024</strong> is mandatory. Storage includes 5,000 m³ of underground rainwater cisterns and 8,000 m³ of landscape retention basins in the Grand Parc.</p>
+            
+            <div class="highlight-box" style="background:#fff3f3; border-left-color: #e74c3c;">
+                <strong>Drought Resilience:</strong> The 4-tier <strong>VigiEau Protocol</strong> governs automated irrigation suspension during heatwaves, ensuring critical reserves for fire safety and drinking water are maintained.
+            </div>
+        </section>
+
+        <section>
+            <h2>6. CONCLUSION</h2>
+            <p>Neuf Méridia is a France 2030 'Demonstrator of the Sustainable City'. By saving 400,000 m³ of drinking-quality water annually, it proves that dense urban growth and ecological stewardship are mutually reinforcing.</p>
+        </section>
+
+        <div class="footer-note">
+            © 2026 EPA Nice Écovallée | Neuf Méridia Blue Water Strategy Research Report
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+

@@ -1,0 +1,316 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resource & Waste Management — Neuf Méridia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-primary: #3D6B4F;
+            --brand-secondary: #BCA37F;
+            --waste-water: #2E7D9A;
+            --mob-red: #e74c3c;
+            --mob-amber: #f39c12;
+            --text-main: #2c3e50;
+            --sub-text: #546e7a;
+            --bg-light: #f8f9fa;
+            --white: #ffffff;
+            --shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-main);
+            background: var(--bg-light);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -40px auto 100px;
+            padding: 0 20px;
+        }
+
+        .report-card {
+            background: var(--white);
+            padding: 60px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            margin-bottom: 10px;
+            color: var(--text-main);
+        }
+
+        .subtitle {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--brand-primary);
+            display: block;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--brand-primary);
+            padding-bottom: 10px;
+            margin-top: 50px;
+            font-size: 24px;
+            color: var(--text-main);
+        }
+
+        h3 {
+            margin-top: 30px;
+            color: var(--brand-primary);
+            font-size: 18px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background: #fbfbfb;
+            color: var(--sub-text);
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        .highlight-box {
+            background: rgba(61, 107, 79, 0.05);
+            border-left: 5px solid var(--brand-primary);
+            padding: 25px;
+            margin: 30px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .nav-btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: var(--brand-primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 14px;
+            transition: 0.3s;
+            margin-bottom: 40px;
+        }
+
+        .nav-btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        .footer-note {
+            font-size: 12px;
+            color: var(--sub-text);
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .tag-row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 4px;
+            background: #eee;
+            color: #555;
+            text-transform: uppercase;
+        }
+            /* Mobile overrides */
+        @media screen and (max-width: 768px) {
+            body { flex-direction: column; }
+            aside { position: relative; width: 100%; height: auto; padding: 20px; }
+            nav button span, .logo span { display: inline !important; }
+            main { margin-left: 0 !important; width: 100%; padding: 20px 15px !important; }
+            .grid-5 { grid-template-columns: 1fr !important; }
+            header, section { padding: 30px 15px; }
+            .container { padding: 0 10px; margin-top: -30px; }
+            h1 { font-size: 32px !important; line-height: 1.2; word-wrap: break-word; }
+            h2 { font-size: 24px !important; }
+            .report-card, .card { padding: 20px; }
+            .projects-grid, .feature-grid, .timeline-summary, .stat-row, .tag-row, div[style*="grid"] { 
+                grid-template-columns: 1fr !important;
+                display: flex !important;
+                flex-direction: column !important;
+            }
+            .stat-row { flex-direction: row !important; flex-wrap: wrap; }
+            .stat-pill { flex: 1 1 40%; margin-bottom: 10px; }
+            .tabs { display: flex; flex-direction: column; width: 100%; }
+            .tab-btn { margin: 5px 0; width: 100%; text-align: left; }
+            img { max-width: 100% !important; height: auto !important; }
+            .visual-box { padding: 0 !important; margin: 20px 0 !important; }
+            .flow-strip { flex-direction: column; gap: 10px; }
+            table { display: block; overflow-x: auto; white-space: nowrap; }
+            th, td { padding: 10px; font-size: 12px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container" style="margin:0 auto; padding:0;">
+        <span class="subtitle">Nice Écovallée — Plaine du Var</span>
+        <h1>NEUF MÉRIDIA RESOURCE & WASTE STRATEGY</h1>
+        <p style="color:var(--sub-text); font-weight:500;">Comprehensive Solid & Liquid Waste Research Report | March 2026</p>
+    </div>
+</header>
+
+<div class="container">
+    <a href="index.html#waste" class="nav-btn">← Back to District Overview</a>
+
+    <div class="report-card">
+        <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:20px; margin-bottom:40px;">
+            <div style="text-align:center;">
+                <img src="assets/site/bottle_return_info.jpg" alt="Bottle Return" style="width:100%; border-radius:8px; height:auto; margin-bottom:10px;">
+                <div style="font-size:12px; font-weight:600; color:var(--brand-primary);">Bottle Deposit Kiosks</div>
+            </div>
+            <div style="text-align:center;">
+                <img src="assets/site/thank_you_cans_info.jpg" alt="Thank You Cans" style="width:100%; border-radius:8px; height:auto; margin-bottom:10px;">
+                <div style="font-size:12px; font-weight:600; color:var(--brand-secondary);">"Thank You" Cans</div>
+            </div>
+            <div style="text-align:center;">
+                <img src="assets/site/trash_sensor_info.jpg" alt="IoT Sensors" style="width:100%; border-radius:8px; height:auto; margin-bottom:10px;">
+                <div style="font-size:12px; font-weight:600; color:var(--mob-amber);">IoT Fill Sensors</div>
+            </div>
+        </div>
+
+        <div style="display:grid; grid-template-columns:1fr 1.2fr; gap:40px; margin-bottom:40px;">
+            <div>
+                <span class="tag" style="background:rgba(61,107,79,0.1); color:var(--brand-primary); margin-bottom:15px; display:inline-block;">District Totals</span>
+                <table>
+                    <tr><th>Metric</th><th>Value</th></tr>
+                    <tr><td>Total Site Area</td><td>64 Hectares</td></tr>
+                    <tr><td>Resident Pop.</td><td>12,000</td></tr>
+                    <tr><td>Daily Workers</td><td>6,000</td></tr>
+                    <tr><td>Daily Visitors</td><td>3,000</td></tr>
+                    <tr><td><strong>Pop. Equivalent</strong></td><td><strong>21,000</strong></td></tr>
+                </table>
+            </div>
+            <div>
+                <span class="tag" style="background:rgba(231,76,60,0.1); color:var(--mob-red); margin-bottom:15px; display:inline-block;">Waste Yields</span>
+                <table>
+                    <tr><th>Yield Type</th><th>Annual Volume</th></tr>
+                    <tr><td>Gross Solid Waste</td><td>~6,760 Tonnes/yr</td></tr>
+                    <tr><td>Recycling/Compost Taget</td><td>&ge;65% (AGEC)</td></tr>
+                    <tr><td>Residual to Energy</td><td>&le;35% (Arianeo)</td></tr>
+                    <tr><td>Liquid Wastewater</td><td>~755,000 m&sup3;/yr</td></tr>
+                    <tr><td>Construction Waste</td><td>~60,000 Tonnes</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <section id="executive-summary">
+            <h2>1. EXECUTIVE SUMMARY</h2>
+            <p>This report provides a comprehensive resource and waste management strategy for the Neuf Méridia eco-district. Serving a daily population equivalent of 21,000, the district aims to exceed France's <strong>loi AGEC (2020)</strong> targets through a world-class circular economy framework. The strategy integrates advanced source separation, on-site methanisation, and energy-from-waste recovery via the metropolitan <strong>Arianeo UVE</strong> complex.</p>
+            <div class="highlight-box">
+                <strong>Key Finding:</strong> Neuf Méridia will generate ~6,760 tonnes of solid waste annually. By achieving a 69% diversion rate, approximately <strong>4,400 tonnes</strong> will be recovered as materials or compost, while the remaining residual 2,360 tonnes will provide renewable energy for the metropolitan grid.
+            </div>
+        </section>
+
+        <section id="waste-generation">
+            <h2>2. WASTE GENERATION CONTEXT</h2>
+            <p>Waste generation scales with the district's diverse demographics. Average residential municipal solid waste is estimated at <strong>522 kg/person/yr</strong>, while commercial sectors contribute an additional 1,300 tonnes from offices, restaurants, and the university campus.</p>
+            <table>
+                <tr>
+                    <th>Sector</th>
+                    <th>Annual Waste</th>
+                    <th>Key Components</th>
+                </tr>
+                <tr><td>Residential Households</td><td>6,264 t/yr</td><td>Organic, Packaging, Bulk</td></tr>
+                <tr><td>Commercial & Offices</td><td>600 t/yr</td><td>Paper, Cardboard, WEEE</td></tr>
+                <tr><td>Restaurants & Retail</td><td>450 t/yr</td><td>Biod&eacute;chets, Packaging, Oil</td></tr>
+                <tr><td>University & Health</td><td>160 t/yr</td><td>DASRI, Lab waste, Bulk</td></tr>
+            </table>
+        </section>
+
+        <section id="solid-waste">
+            <h2>3. SOLID WASTE STREAMS</h2>
+            <h3>3.1 Municipal Solid Waste (OMR)</h3>
+            <p>Residual waste is directed to the <strong>Arianeo UVE</strong> for energy recovery. Target: less than 200 kg per resident per year.</p>
+            
+            <h3>3.2 Biod&eacute;chets & Organic Waste</h3>
+            <p>Representing 30-35% of the total bin, organic waste is sorted at source. Management includes:</p>
+            <ul>
+                <li><strong>Brown Bins:</strong> Mandatory building-level organic collection.</li>
+                <li><strong>Grand Parc Loop:</strong> 215 t/yr of green waste composted on-site for park landscaping.</li>
+                <li><strong>Methanisation:</strong> Potential on-site biogas digester for 400&ndash;600 t/yr of food waste.</li>
+            </ul>
+
+            <h3>3.3 Recyclable Packaging (Yellow Bin)</h3>
+            <p>NMCD follows Nice M&eacute;tropole's 2019 extension: all plastic, metal, and cardboard packaging is recovered (655 t/yr).</p>
+        </section>
+
+        <section id="liquid-waste">
+            <h2>4. LIQUID WASTE MANAGEMENT</h2>
+            <p>Domestic wastewater (~755,000 m&sup3;/yr) is treated at the <strong>Haliotis 2</strong> স্টেশন (STEP), a &euro;700M modernization project. The plant removes 90% of microplastics and pharmaceutical residues while producing 5 million m&sup3;/yr of <strong>Class A REUT</strong> recycled water.</p>
+            <div class="highlight-box" style="background:rgba(46,125,154,0.05); border-left-color:var(--waste-water);">
+                <strong>Sludge Valorisation:</strong> Wastewater sludge is thermally dried and digested to produce biogas, feeding the Dalkia Grand Ar&eacute;nas heat network.
+            </div>
+        </section>
+
+        <section id="infrastructure">
+            <h2>5. RECYCLING INFRASTRUCTURE</h2>
+            <h3>5.1 Pneumatic Collection (PNEU)</h3>
+            <p>A high-performance underground vacuum system transports waste at 25m/s to a central technical terminal, removing collection trucks from pedestrian areas and reducing noise and odour emissions.</p>
+
+            <h3>5.2 Arianeo UVE: The Circular Energy Loop</h3>
+            <p>The Arianeo waste-to-energy plant ( DSP from 2021) transforms residual waste into 170,000 MWh of electricity and 140,000 MWh of heat. It also produces <strong>Green Hydrogen</strong> from electrolysis to fuel the M&eacute;tropole's hydrogen bus and waste collection fleet.</p>
+        </section>
+
+        <section id="construction">
+            <h2>6. CONSTRUCTION WASTE</h2>
+            <p>Delivery of Phases 1&ndash;3 will generate 40,000&ndash;60,000 tonnes of construction waste. EPA Nice &Eacute;covall&eacute;e mandates a <strong>&ge;70% material recovery rate</strong> via selective deconstruction and on-site reuse protocols.</p>
+        </section>
+
+        <section id="governance">
+            <h2>7. GOVERNANCE & COMPLIANCE</h2>
+            <p>The strategy is governed by the <strong>Loi AGEC 2020</strong> and the <strong>EU Waste Framework Directive</strong>. Monitoring includes annual MODECOM studies and real-time smart bin fill-level sensors across the district IoT network.</p>
+        </section>
+
+        <section id="conclusion">
+            <h2>8. CONCLUSION</h2>
+            <p>Neuf M&eacute;ridia sets a new benchmark for urban circularity. By transforming 10,000+ tonnes of annual output into renewable energy, high-grade compost, and recovered materials, the district proves that zero-landfill urban growth is achievable within the Nice Eco-Vall&eacute;e framework.</p>
+        </section>
+
+        <div class="footer-note">
+            &copy; 2026 EPA Nice &Eacute;covall&eacute;e | Neuf M&eacute;ridia Resource & Waste Management Strategy Report
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+
